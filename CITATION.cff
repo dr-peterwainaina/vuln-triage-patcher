@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Vulnerability Triage and Patcher"
+abstract: "Rule-based scanner for risky Python patterns, with an automatic fix and verification for unsafe YAML loading."
+type: software
+authors:
+  - family-names: Wainaina
+    given-names: Peter
+repository-code: "https://github.com/dr-peterwainaina/vuln-triage-patcher"
+license: MIT
+version: "1.0.0"
